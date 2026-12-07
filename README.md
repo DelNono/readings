@@ -61,8 +61,8 @@ Book reading tracker
 | 2014 |King, Stephen|On writing| Read | ***** |
 | 2017 |King, Stephen|Carrie| Read | *** |
 | 2013 |Escriva de Balaguer, Josemaria|Camino| Read | ** |
-| 2012 |Tolkien, JRR|El señor de los anillos| Read | **** |
-| 2012 |Tolkien, JRR|El hobbit| Read | ***** |
+| 2013 |Tolkien, JRR|El señor de los anillos| Read | **** |
 | 2013 |Brown, Dan|The Da Vinci code| Read | **** |
 | 2013 |Brown, Dan|Angels and daemons| Read | ***** |
+| 2012 |Tolkien, JRR|El hobbit| Read | ***** |
 
