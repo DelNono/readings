@@ -2,7 +2,7 @@ Book reading tracker
 
 | Year | Author | Title | Status | Rating |
 |------|--------|-------|--------|--------|
-| 2019 |Macri, Mauricio| Franco | Reading now | |
+| 2026 |Macri, Mauricio| Franco | Reading now | |
 | 2026 |Conan Doyle, Arthur|Sherlock Holmes - Estudio en Escarlata| Paused | |
 | 2019 |Brown, Dan|Origen| Queued | |
 | 2013 |Clarke, Arthur|The garden of Rama| Queued | |
