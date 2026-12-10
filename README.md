@@ -2,7 +2,6 @@ Book reading tracker
 
 | Year | Author | Title | Status | Rating |
 |------|--------|-------|--------|--------|
-| 2026 |Macri, Mauricio| Franco | Reading now | |
 | 2026 |Conan Doyle, Arthur|Sherlock Holmes - Estudio en Escarlata| Paused | |
 | 2019 |Brown, Dan|Origen| Queued | |
 | 2013 |Clarke, Arthur|The garden of Rama| Queued | |
@@ -22,6 +21,7 @@ Book reading tracker
 | 2025 |Dostoievski, Fiodor|Crimen y castigo| Archived | |
 | 2013 |Pessoa, Fernando|Navegar e preciso| Archived | |
 | 2026 |Stevenson, Robert Louis|La flecha negra| Archived |  |
+| 2026 |Macri, Mauricio| Franco | Read | *** |
 | 2026 |Shakespeare, William|Macbeth| Read | ** |
 | 2026 |Schnitzler, Arthur|Dream story| Read | *** |
 | 2026 |Stevenson, Robert Louis|La isla del tesoro| Read | ***** |
