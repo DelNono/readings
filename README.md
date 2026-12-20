@@ -2,13 +2,14 @@ Book reading tracker
 
 | Year | Author | Title | Status | Rating |
 |------|--------|-------|--------|--------|
+| 2026 |Speranzini Jr, Dauro|Liberdade sequestrada| Reading now | |
 | 2026 |Conan Doyle, Arthur|Sherlock Holmes - Estudio en Escarlata| Paused | |
-| 2019 |Brown, Dan|Origen| Queued | |
-| 2013 |Clarke, Arthur|The garden of Rama| Queued | |
-| 2026 |Orwell, George|1984| Queued | |
-| 2022 |Tolkien, JRR|Beren y Luthien| Queued | |
-| 2026 |Garcia Marquez, Gabriel|Cien años de soledad| Wish | |
-| 2026 |Borges, Jorge Luis|El libro de arena| Wish | |
+| 2027 |Brown, Dan|Origen| Queued | |
+| 2027 |Clarke, Arthur|The garden of Rama| Queued | |
+| 2027 |Orwell, George|1984| Queued | |
+| 2027 |Tolkien, JRR|Beren y Luthien| Queued | |
+| 2027 |Garcia Marquez, Gabriel|Cien años de soledad| Wish | |
+| 2027 |Borges, Jorge Luis|El libro de arena| Wish | |
 | 2026 |Harper Lee, Nell|Matar un ruiseñor| Wish | |
 | 2026 |Mann, Thomas|La muerte en Venecia| Wish | |
 | 2026 |De Laclos, Pierre|Las amistades peligrosas| Wish | |
